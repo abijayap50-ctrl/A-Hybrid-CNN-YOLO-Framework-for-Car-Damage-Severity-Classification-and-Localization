@@ -22,11 +22,11 @@ This project is designed as a practical **MLOps learning project**, with modular
 
 AI & Data Science Graduate | Python Developer | Machine Learning Engineer
 
-- **Portfolio:** https://basilbaasi.github.io/
-- **Email:** basilck618@gmail.com
-- **LinkedIn:** linkedin.com/in/basilck
-- **GitHub:** github.com/basilbaasi
-- **Location:** Thrissur, Kerala, India
+- **Portfolio:** https://portfolio-project-3exl.onrender.com
+- **Email:** abijayap50@gmail.com
+- **LinkedIn:**https://linkedin.com/in/abijay-ap-2004
+- **GitHub:** github.com/abijayap50-ctrl
+- **Location:** Palakkad, Kerala, India
 
 ---
 
@@ -341,10 +341,10 @@ damage_api/configs/params.yaml
 
 ## Connect With Me
 
-- Portfolio: https://basilbaasi.github.io/
-- Email: basilck618@gmail.com
-- LinkedIn: linkedin.com/in/basilck
-- GitHub: github.com/basilbaasi
+- Portfolio: https://portfolio-project-3exl.onrender.com
+- Email: abijayap50@gmail.com
+- LinkedIn: linkedin.com/in/abijay-ap-2004
+- GitHub: github.com/abijayap50-ctrl
 
 ---
 
