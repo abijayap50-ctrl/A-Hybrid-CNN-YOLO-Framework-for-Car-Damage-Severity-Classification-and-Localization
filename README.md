@@ -18,7 +18,7 @@ This project is designed as a practical **MLOps learning project**, with modular
 
 ## Author
 
-**Basil C K**
+**Abijay A P**
 
 AI & Data Science Graduate | Python Developer | Machine Learning Engineer
 
